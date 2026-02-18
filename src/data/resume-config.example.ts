@@ -1,41 +1,32 @@
 import type { ResumeConfig } from './types'
 
-/**
- * This is an example configuration file.
- * Copy this file to `resume-config.ts` and fill in your own information.
- *
- * All text fields that support multiple languages use the `LocalizedString` format:
- * { en: "English text", fr: "Texte français" }
- *
- * Add as many languages as you need — just make sure to list them in `languages.available`.
- */
 export const resumeConfig: ResumeConfig = {
   // ===== PERSONAL INFO =====
   personal: {
-    name: 'Jane Doe',
-    photo: '/images/photo.jpg', // Place your photo in public/images/
-    photoBackEmoji: '👩‍💻', // Shown when clicking the photo (3D flip)
+    name: 'Stéphane POSSAMAI',
+    photo: '/images/photo.jpg',
+    photoBackEmoji: '🎛️',
     title: {
-      en: 'Fullstack Developer',
-      fr: 'Développeuse Fullstack',
+      en: 'Product Owner',
+      fr: 'Product Owner',
     },
     subtitle: {
-      en: '6 years of experience',
-      fr: '6 ans d\'expérience',
+      en: 'Product delivery in Agile environments, bridging users and tech teams',
+      fr: 'Delivery produit en Agile, au contact des utilisateurs et des équipes techniques',
     },
-    location: 'Paris, France',
+    location: 'Antibes (06600), France',
   },
 
   // ===== SEO (used in <head> meta tags) =====
   seo: {
-    title: 'Jane Doe — Fullstack Developer',
-    description: 'Interactive resume of Jane Doe, Fullstack Developer specializing in React and TypeScript.',
+    title: 'Stéphane POSSAMAI — Product Owner',
+    description: 'Interactive resume of Stéphane Possamai, Product Owner with experience in fintech, SaaS and large-scale deployments.',
   },
 
   // ===== LANGUAGES =====
   languages: {
-    default: 'en',
-    available: ['en', 'fr'],
+    default: 'fr',
+    available: ['fr', 'en'],
     labels: {
       en: 'EN',
       fr: 'FR',
@@ -44,11 +35,11 @@ export const resumeConfig: ResumeConfig = {
 
   // ===== CONTACT =====
   contact: [
-    { type: 'github', label: 'janedoe', href: 'https://github.com/janedoe' },
-    { type: 'linkedin', label: 'Jane Doe', href: 'https://linkedin.com/in/janedoe' },
-    { type: 'email', label: 'jane@example.com' },
-    { type: 'phone', label: '+33 6 12 34 56 78' },
-    { type: 'location', label: 'Paris, France' },
+    { type: 'email', label: 'stefposs@gmail.com' },
+    { type: 'phone', label: '+33 6 87 02 18 91' },
+    { type: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com' },
+    { type: 'github', label: 'StefPoss', href: 'https://github.com/StefPoss' },
+    { type: 'location', label: 'Antibes (06), France' },
   ],
 
   // ===== SKILLS =====
@@ -58,49 +49,60 @@ export const resumeConfig: ResumeConfig = {
       type: 'languages',
       items: [
         { name: { en: 'French', fr: 'Français' }, level: { en: 'Native', fr: 'Natif' } },
-        { name: { en: 'English', fr: 'Anglais' }, level: { en: 'Professional', fr: 'Professionnel' }, details: 'TOEIC 910' },
+        { name: { en: 'English', fr: 'Anglais' }, level: { en: 'C1', fr: 'C1' } },
+        { name: { en: 'Italian', fr: 'Italien' }, level: { en: 'A2', fr: 'A2' } },
       ],
     },
     {
-      title: { en: 'Frontend', fr: 'Frontend' },
-      type: 'badges',
-      items: [
-        { name: 'React' },
-        { name: 'TypeScript' },
-        { name: 'Angular' },
-      ],
-    },
-    {
-      title: { en: 'Backend', fr: 'Backend' },
-      type: 'badges',
-      items: [
-        { name: 'Node.js' },
-        { name: 'Python' },
-      ],
-    },
-    {
-      title: { en: 'Database', fr: 'Base de données' },
-      type: 'badges',
-      items: [
-        { name: 'PostgreSQL' },
-        { name: 'MongoDB' },
-      ],
-    },
-    {
-      title: { en: 'DevOps', fr: 'DevOps' },
-      type: 'badges',
-      items: [
-        { name: 'Docker' },
-        { name: 'Kubernetes' },
-        { name: 'AWS' },
-        { name: 'GitHub Actions' },
-      ],
-    },
-    {
-      title: { en: 'Methodologies', fr: 'Méthodologies' },
+      title: { en: 'Product & Functional', fr: 'Produit & Fonctionnel' },
       type: 'text',
       items: [
-        { name: { en: 'Agile/Scrum, TDD, Code Review, CI/CD', fr: 'Agile/Scrum, TDD, Code Review, CI/CD' } },
+        {
+          name: {
+            en: 'Requirements gathering, User Stories, prioritization, acceptance criteria, UAT, defect tracking, product lifecycle',
+            fr: 'Recueil besoins, User Stories, priorisation, critères d’acceptation, recette (UAT), suivi anomalies, cycle de vie produit',
+          },
+        },
+      ],
+    },
+    {
+      title: { en: 'Methods & Tools', fr: 'Méthodes & Outils' },
+      type: 'badges',
+      items: [
+        { name: 'Agile (Kanban)' },
+        { name: 'Jira' },
+        { name: 'Trello' },
+        { name: 'Notion' },
+        { name: 'Figma' },
+        { name: 'Git / GitHub' },
+        { name: 'Postman' },
+      ],
+    },
+    {
+      title: { en: 'Technical Culture', fr: 'Culture technique' },
+      type: 'badges',
+      items: [
+        { name: 'Web' },
+        { name: 'API' },
+        { name: 'Databases' },
+        { name: 'JavaScript' },
+        { name: 'React' },
+        { name: 'Node.js' },
+        { name: 'Express' },
+        { name: 'No-code (Zapier, Make, n8n)' },
+        { name: 'AI-assisted prototyping' },
+      ],
+    },
+    {
+      title: { en: 'Soft skills', fr: 'Soft skills' },
+      type: 'text',
+      items: [
+        {
+          name: {
+            en: 'Analysis & synthesis, cross-team communication, rigor, user experience focus, adaptability, knowledge sharing, systems thinking',
+            fr: 'Analyse & synthèse, communication transverse, rigueur, sens UX, adaptabilité, transmission, vision systémique',
+          },
+        },
       ],
     },
   ],
@@ -108,236 +110,284 @@ export const resumeConfig: ResumeConfig = {
   // ===== PROFESSIONAL EXPERIENCES =====
   experiences: [
     {
-      id: 'company-a',
-      company: { en: 'TechCorp', fr: 'TechCorp' },
-      role: { en: 'Senior Fullstack Developer', fr: 'Développeuse Fullstack Senior' },
+      id: 'izicap-po',
+      company: { en: 'Izicap', fr: 'Izicap' },
+      role: { en: 'Product Owner / Associate Product Manager', fr: 'Product Owner / Associate Product Manager' },
       type: { en: 'Permanent', fr: 'CDI' },
-      period: { en: '2022 - Present', fr: '2022 - Présent' },
+      period: { en: '2018 - 2024', fr: '2018 - 2024' },
       description: {
-        en: 'Led the development of a SaaS platform used by 10k+ users. Built microservices architecture and modern React frontend.',
-        fr: 'Direction du développement d\'une plateforme SaaS utilisée par 10k+ utilisateurs. Architecture microservices et frontend React moderne.',
+        en: 'Product ownership for applications deployed on 5,000+ payment terminals.',
+        fr: 'Pilotage produit d’applications déployées sur plus de 5000 terminaux de paiement.',
       },
-      techs: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Docker', 'AWS'],
+      techs: ['Agile', 'Kanban', 'User Stories', 'UAT', 'Payment terminals'],
       isHighlighted: true,
       details: {
         context: {
-          en: 'Team of 8 developers within a 50-person product company. Agile/Scrum methodology with 2-week sprints, CI/CD pipeline with GitHub Actions, code reviews on every PR.',
-          fr: 'Équipe de 8 développeurs au sein d\'une société produit de 50 personnes. Méthodologie Agile/Scrum avec sprints de 2 semaines, pipeline CI/CD avec GitHub Actions, code review sur chaque PR.',
+          en: 'Product role at the intersection of business needs, field constraints and R&D delivery.',
+          fr: 'Rôle produit à l’interface entre besoins métiers, contraintes terrain et delivery R&D.',
         },
         tasks: {
           en: [
-            'Designed and implemented the frontend architecture (monorepo, shared component library)',
-            'Built a real-time notification system using WebSockets and Redis pub/sub',
-            'Migrated legacy codebase from JavaScript to TypeScript (200+ files)',
-            'Implemented role-based access control (RBAC) across the entire platform',
-            'Set up automated testing with 85% code coverage (unit, integration, E2E)',
-            'Led the migration from REST to GraphQL for the main API',
-            'Built a dashboard analytics module with interactive charts and export features',
-            'Mentored 3 junior developers through pair programming and weekly 1-on-1s',
+            'Gathered business requirements and translated them into prioritized user stories',
+            'Validated user journeys and acceptance criteria',
+            'Coordinated a 4-person R&D team in Agile (Kanban)',
+            'Contributed to large-scale deployment quality and delivered value',
           ],
           fr: [
-            'Conception et implémentation de l\'architecture frontend (monorepo, bibliothèque de composants partagés)',
-            'Création d\'un système de notifications temps réel via WebSockets et Redis pub/sub',
-            'Migration du code legacy de JavaScript vers TypeScript (200+ fichiers)',
-            'Implémentation d\'un contrôle d\'accès basé sur les rôles (RBAC) sur toute la plateforme',
-            'Mise en place de tests automatisés avec 85% de couverture (unitaires, intégration, E2E)',
-            'Pilotage de la migration de REST vers GraphQL pour l\'API principale',
-            'Développement d\'un module de tableau de bord analytique avec graphiques interactifs et export',
-            'Mentorat de 3 développeurs juniors via pair programming et 1-on-1 hebdomadaires',
+            'Recueil des besoins métiers et traduction en user stories priorisées',
+            'Validation des parcours utilisateurs et critères d’acceptation',
+            'Coordination d’une équipe R&D (4 pers.) en Agile (Kanban)',
+            'Contribution à la qualité du déploiement et à la valeur réellement livrée',
           ],
         },
         training: {
-          en: [
-            'AWS Solutions Architect certification',
-            'Internal training on Kubernetes orchestration',
-          ],
-          fr: [
-            'Certification AWS Solutions Architect',
-            'Formation interne sur l\'orchestration Kubernetes',
-          ],
+          en: [],
+          fr: [],
         },
         env: {
-          en: 'React / TypeScript / Node.js / PostgreSQL / GraphQL / Redis / Docker / AWS / GitHub Actions / Datadog',
-          fr: 'React / TypeScript / Node.js / PostgreSQL / GraphQL / Redis / Docker / AWS / GitHub Actions / Datadog',
+          en: 'Agile Kanban / Jira / Product discovery & delivery / Payment ecosystem',
+          fr: 'Agile Kanban / Jira / Discovery & delivery / Écosystème monétique',
         },
       },
     },
     {
-      id: 'company-b',
-      company: { en: 'WebAgency', fr: 'WebAgency' },
-      role: { en: 'Frontend Developer', fr: 'Développeuse Frontend' },
+      id: 'izicap-support',
+      company: { en: 'Izicap', fr: 'Izicap' },
+      role: { en: 'Customer Success / Technical Support', fr: 'Customer Success / Support Technique' },
       type: { en: 'Permanent', fr: 'CDI' },
-      period: { en: '2019 - 2022', fr: '2019 - 2022' },
+      period: { en: '2017 - 2018', fr: '2017 - 2018' },
       description: {
-        en: 'Developed responsive web applications for various clients. Specialized in React and Angular projects.',
-        fr: 'Développement d\'applications web responsives pour divers clients. Spécialisée en projets React et Angular.',
+        en: 'Application support for payment, mobile and embedded systems with high incident volume.',
+        fr: 'Support technique applicatif monétique, mobile et embarqué, avec forte volumétrie d’incidents.',
       },
-      techs: ['React', 'Angular', 'TypeScript', 'SCSS'],
+      techs: ['Support', 'Incidents', 'Documentation'],
       details: {
         context: {
-          en: 'Digital agency with 20+ clients across various industries (retail, finance, healthcare). Team of 12 developers, working on 3-4 projects simultaneously.',
-          fr: 'Agence digitale avec 20+ clients dans différents secteurs (retail, finance, santé). Équipe de 12 développeurs, travaillant sur 3-4 projets simultanément.',
+          en: 'Operational support role with a focus on qualification, documentation and continuous improvement.',
+          fr: 'Support opérationnel centré sur qualification, documentation et amélioration continue.',
         },
         tasks: {
           en: [
-            'Built 15+ client-facing web applications from scratch',
-            'Created and maintained a shared design system used across all agency projects',
-            'Implemented complex form workflows with multi-step validation',
-            'Optimized web performance achieving 90+ scores on Core Web Vitals',
-            'Integrated third-party APIs (payment, CRM, analytics)',
-            'Set up Storybook documentation for reusable components',
-            'Collaborated closely with UX designers to translate Figma mockups into pixel-perfect UIs',
+            'Handled 20+ incidents per day and qualified functional pain points',
+            'Structured user and support documentation',
+            'Contributed to continuous improvement of user experience',
           ],
           fr: [
-            'Développement de 15+ applications web clients from scratch',
-            'Création et maintenance d\'un design system partagé utilisé sur tous les projets de l\'agence',
-            'Implémentation de workflows de formulaires complexes avec validation multi-étapes',
-            'Optimisation des performances web avec scores 90+ sur les Core Web Vitals',
-            'Intégration d\'APIs tierces (paiement, CRM, analytics)',
-            'Mise en place de la documentation Storybook pour les composants réutilisables',
-            'Collaboration étroite avec les designers UX pour traduire les maquettes Figma en interfaces pixel-perfect',
+            'Gestion de plus de 20 incidents par jour et qualification des irritants fonctionnels',
+            'Structuration de la documentation utilisateurs et support',
+            'Contribution à l’amélioration continue de l’expérience utilisateur',
           ],
         },
         training: {
-          en: [
-            'Angular Advanced workshop (2 days)',
-            'Accessibility (WCAG 2.1) certification',
-          ],
-          fr: [
-            'Workshop Angular Avancé (2 jours)',
-            'Certification Accessibilité (WCAG 2.1)',
-          ],
+          en: [],
+          fr: [],
         },
         env: {
-          en: 'React / Angular / TypeScript / SCSS / Tailwind CSS / Storybook / Figma / GitLab CI',
-          fr: 'React / Angular / TypeScript / SCSS / Tailwind CSS / Storybook / Figma / GitLab CI',
+          en: 'Support workflow / ticketing / payment & embedded constraints',
+          fr: 'Support / ticketing / contraintes monétiques et embarquées',
         },
       },
     },
     {
-      id: 'internship',
-      company: { en: 'StartupXYZ', fr: 'StartupXYZ' },
-      role: { en: 'Fullstack Developer Intern', fr: 'Stagiaire Développeuse Fullstack' },
-      type: { en: 'Internship', fr: 'Stage' },
-      period: { en: '2018 - 2019', fr: '2018 - 2019' },
+      id: 'azameo',
+      company: { en: 'Azameo', fr: 'Azameo' },
+      role: { en: 'Affiliate & Traffic Manager', fr: 'Affiliate & Traffic Manager' },
+      type: { en: 'Permanent', fr: 'CDI' },
+      period: { en: '2017', fr: '2017' },
       description: {
-        en: 'Contributed to the development of an e-commerce platform. Gained experience in fullstack development.',
-        fr: 'Contribution au développement d\'une plateforme e-commerce. Acquisition d\'expérience en développement fullstack.',
+        en: 'Managed 20 webmarketing campaigns, KPI tracking and optimization recommendations.',
+        fr: 'Gestion de 20 campagnes webmarketing, suivi KPI et recommandations d’optimisation.',
       },
-      techs: ['React', 'Node.js', 'MongoDB', 'Machine Learning'],
+      techs: ['KPI', 'Acquisition', 'E-commerce'],
       details: {
         context: {
-          en: 'Early-stage startup (seed round), small team of 5 developers building an e-commerce platform from the ground up. Fast-paced environment with weekly releases.',
-          fr: 'Startup en phase de démarrage (seed round), petite équipe de 5 développeurs construisant une plateforme e-commerce from scratch. Environnement rapide avec des releases hebdomadaires.',
+          en: 'Performance marketing role with reporting and cross-team coordination.',
+          fr: 'Rôle marketing performance avec reporting et coordination transverse.',
         },
         tasks: {
           en: [
-            'Developed the product catalog with advanced filtering and search',
-            'Built the shopping cart with real-time inventory checking',
-            'Integrated Stripe payment gateway with 3D Secure support',
-            'Implemented user authentication with JWT and OAuth (Google, Facebook)',
-            'Created an admin dashboard for order management and analytics',
-            'Wrote API documentation with Swagger/OpenAPI',
+            'Managed campaigns and monitored KPIs',
+            'Analyzed results and proposed optimization actions',
+            'Coordinated e-commerce projects and contributed to customer support',
           ],
           fr: [
-            'Développement du catalogue produits avec filtrage avancé et recherche',
-            'Création du panier d\'achat avec vérification de stock en temps réel',
-            'Intégration de la passerelle de paiement Stripe avec support 3D Secure',
-            'Implémentation de l\'authentification utilisateur avec JWT et OAuth (Google, Facebook)',
-            'Création d\'un tableau de bord admin pour la gestion des commandes et les analytics',
-            'Rédaction de la documentation API avec Swagger/OpenAPI',
+            'Gestion des campagnes et suivi des KPI',
+            'Analyse des KPI et recommandations d’optimisation',
+            'Coordination de projets e-commerce et support client',
           ],
         },
+        training: {
+          en: [],
+          fr: [],
+        },
         env: {
-          en: 'React / Node.js / Express / MongoDB / Stripe / JWT / Docker / Heroku',
-          fr: 'React / Node.js / Express / MongoDB / Stripe / JWT / Docker / Heroku',
+          en: 'Tracking / reporting / partner ecosystem',
+          fr: 'Tracking / reporting / écosystème partenaires',
         },
       },
+    },
+    {
+      id: 'weshoot',
+      company: { en: 'WeShoot (Laporte Holding)', fr: 'WeShoot (Laporte Holding)' },
+      role: { en: 'Assistant Product Manager (Mobile & Web)', fr: 'Assistant Chef de Produit Mobile & Web' },
+      type: { en: 'Permanent', fr: 'CDI' },
+      period: { en: '2014 - 2016', fr: '2014 - 2016' },
+      description: {
+        en: 'Specifications for a B2C mobile application used by 2,000 users in a sports context.',
+        fr: 'Spécifications d’une application mobile B2C utilisée par 2000 utilisateurs dans le sport.',
+      },
+      techs: ['Specs', 'Agile', 'Support users'],
+      details: {
+        context: {
+          en: 'Product support, specs and partner relations in a niche B2C app.',
+          fr: 'Produit, specs et relation partenaires sur une appli B2C de niche.',
+        },
+        tasks: {
+          en: [
+            'Wrote functional specifications for mobile and web',
+            'Coordinated teams in Agile (Kanban)',
+            'Provided user support and managed partner relations',
+          ],
+          fr: [
+            'Rédaction de spécifications mobile et web',
+            'Coordination des équipes en Agile (Kanban)',
+            'Support utilisateurs et relations partenaires (industriels, médias)',
+          ],
+        },
+        training: {
+          en: [],
+          fr: [],
+        },
+        env: {
+          en: 'Product coordination / user support / partner ecosystem',
+          fr: 'Coordination produit / support / partenaires',
+        },
+      },
+    },
+    {
+      id: 'navteq',
+      company: { en: 'NAVTEQ & GéoRéférence', fr: 'NAVTEQ & GéoRéférence' },
+      role: { en: 'GIS Analyst & Cartographer', fr: 'Analyste SIG & Cartographe' },
+      type: { en: 'Permanent', fr: 'CDI' },
+      period: { en: '1995 - 2014', fr: '1995 - 2014' },
+      description: {
+        en: 'Spatial data analysis on 25M+ addresses and POIs, database validation and releases, UAT on a proprietary tool.',
+        fr: 'Analyse de données spatiales sur plus de 25 millions d’adresses et POI, validation et release de DB, UAT sur outil propriétaire.',
+      },
+      techs: ['Data quality', 'Validation', 'UAT', 'GIS'],
+      details: {
+        context: {
+          en: 'Long-term data quality and validation work on large spatial datasets.',
+          fr: 'Travail long terme de qualité et validation sur des volumes massifs de données spatiales.',
+        },
+        tasks: {
+          en: [
+            'Analyzed spatial datasets at very large scale',
+            'Validated and released spatial databases',
+            'Performed UAT for a proprietary application (Probe Data)',
+          ],
+          fr: [
+            'Analyse de données spatiales à grande échelle',
+            'Validation et release de bases de données spatiales',
+            'Tests de conformité (UAT) pour application propriétaire (Probe Data)',
+          ],
+        },
+        training: {
+          en: [],
+          fr: [],
+        },
+        env: {
+          en: 'GIS workflows / data validation / release process',
+          fr: 'Workflows SIG / validation / process de release',
+        },
+      },
+    },
+    {
+      id: 'audio',
+      company: { en: 'Freelance', fr: 'Freelance' },
+      role: { en: 'Sound Engineer (Studio & Live)', fr: 'Ingénieur du son (Studio & Live)' },
+      type: { en: 'Freelance', fr: 'Freelance' },
+      period: { en: '1996 - 2004', fr: '1996 - 2004' },
+      description: {
+        en: 'Recording, mixing, editing, mastering and technical operations.',
+        fr: 'Prise de son, mixage, montage, mastering, gestion technique.',
+      },
+      techs: ['Audio', 'Live', 'Studio'],
+    },
+    {
+      id: 'webmaster',
+      company: { en: 'Freelance', fr: 'Freelance' },
+      role: { en: 'Webmaster & Web Project Manager', fr: 'Webmaster & Chef de Projet Web' },
+      type: { en: 'Freelance', fr: 'Freelance' },
+      period: { en: '1999 - 2004', fr: '1999 - 2004' },
+      description: {
+        en: 'Specifications and delivery follow-up for 50 web projects, user training and technical support.',
+        fr: 'Spécifications et suivi de 50 projets web, formation utilisateurs et accompagnement technique.',
+      },
+      techs: ['Web', 'Specs', 'Support'],
     },
   ],
 
   // ===== PROJECTS (optional) =====
-  projects: [
-    {
-      id: 'project-a',
-      title: { en: 'WeatherApp', fr: 'WeatherApp' },
-      description: {
-        en: 'A real-time weather dashboard built with React and OpenWeather API.',
-        fr: 'Un tableau de bord météo en temps réel construit avec React et l\'API OpenWeather.',
-      },
-      techs: ['React', 'TypeScript'],
-      url: 'https://weather-app.example.com',
-      github: 'https://github.com/janedoe/weather-app',
-    },
-    {
-      id: 'project-b',
-      title: { en: 'TaskManager', fr: 'TaskManager' },
-      description: {
-        en: 'A Kanban-style task management tool with drag-and-drop.',
-        fr: 'Un outil de gestion de tâches style Kanban avec glisser-déposer.',
-      },
-      techs: ['React', 'Node.js', 'PostgreSQL'],
-      github: 'https://github.com/janedoe/task-manager',
-    },
-  ],
+  projects: [],
 
   // ===== EDUCATION =====
   education: [
     {
-      school: { en: 'University of Paris', fr: 'Université de Paris' },
-      degree: { en: 'Master in Computer Science', fr: 'Master Informatique' },
-      specialty: { en: 'Web & Mobile Development', fr: 'Développement Web & Mobile' },
-      period: '2017 - 2019',
+      school: { en: 'La Capsule (Nice)', fr: 'La Capsule (Nice)' },
+      degree: { en: 'Web & Mobile Application Developer Bootcamp', fr: 'Bootcamp Concepteur Développeur Applications Web & Mobile' },
+      period: '2025',
     },
     {
-      school: { en: 'University of Paris', fr: 'Université de Paris' },
-      degree: { en: 'Bachelor in Computer Science', fr: 'Licence Informatique' },
-      period: '2014 - 2017',
+      school: { en: 'APMG International', fr: 'APMG International' },
+      degree: { en: 'AgilePM Foundation', fr: 'AgilePM Foundation' },
+      period: '2017',
+    },
+    {
+      school: { en: 'Skema Business School (Lille)', fr: 'Skema Business School (Lille)' },
+      degree: { en: 'Advanced Master: Digital Marketing & E-commerce', fr: 'Mastère Spécialisé Marketing Digital & Commerce Électronique' },
+      period: '2016 - 2017',
+    },
+    {
+      school: { en: 'University of Orléans', fr: 'Université d’Orléans' },
+      degree: { en: 'MSc in Geomatics (GIS)', fr: 'Maîtrise de Sciences et Techniques en Géomatique (Cartographie & SIG)' },
+      period: '1992 - 1994',
+    },
+    {
+      school: { en: 'STAFF (Carquefou)', fr: 'STAFF (Carquefou)' },
+      degree: { en: 'Technical Stage Agent, Sound Capture Specialization', fr: 'Agent Technique du Spectacle, spécialisation captation sonore' },
+      period: '1996',
     },
   ],
 
   // ===== HOBBIES (optional) =====
   hobbies: [
     {
+      title: { en: 'Scuba diving', fr: 'Plongée sous-marine' },
+      details: [
+        { en: 'PADI Advanced Open Water + Nitrox', fr: 'PADI Advanced Open Water + Nitrox' },
+        { en: '100+ dives (Mediterranean, Red Sea, Caribbean, Oceania)', fr: '100+ plongées (Méditerranée, Mer Rouge, Caraïbes, Océanie)' },
+      ],
+    },
+    {
       title: { en: 'Photography', fr: 'Photographie' },
       details: [
-        { en: 'Street photography', fr: 'Photo de rue' },
-        { en: '5 years', fr: '5 ans' },
+        { en: 'Fuji X-T1, 23mm f/1.4, 16-80 f/4', fr: 'Fuji X-T1, 23mm f/1.4, 16-80 f/4' },
+        { en: 'Street photography, workshops, exhibitions', fr: 'Street photo, workshops, participation à des expos' },
       ],
     },
     {
-      title: { en: 'Hiking', fr: 'Randonnée' },
+      title: { en: 'Modular synthesis', fr: 'Synthétiseurs modulaires' },
       details: [
-        { en: 'Mountain trails', fr: 'Sentiers de montagne' },
-      ],
-    },
-    {
-      title: { en: 'Open Source', fr: 'Open Source' },
-    },
-    {
-      title: { en: 'Guitar', fr: 'Guitare' },
-      details: [
-        { en: '3 years', fr: '3 ans' },
+        { en: 'Soma Lyra-8, Make Noise 0-Coast + 0-Ctrl, Instruō Arbhar', fr: 'Soma Lyra-8, Make Noise 0-Coast + 0-Ctrl, Instruō Arbhar' },
+        { en: 'Learning Sound & Synthesis (Sarah Belle Reid)', fr: 'Learning Sound & Synthesis (Sarah Belle Reid)' },
       ],
     },
   ],
 
-  // ===== PDF (optional — place your PDF in public/cv/) =====
-  // Use a string for the same PDF in all languages,
-  // or a LocalizedString for one PDF per language (button is hidden if no PDF for the current language).
-  pdf: {
-    label: { en: 'Download PDF', fr: 'Télécharger le PDF' },
-    path: { en: '/cv/resume-en.pdf', fr: '/cv/resume-fr.pdf' },
-  },
-
   // ===== THEME =====
   theme: {
-    preset: 'warm', // 'minimal' | 'warm' | 'ocean' | 'forest' | 'slate' | 'lilac'
-    // You can override individual colors:
-    // colors: {
-    //   primary: '#8B5A2B',
-    //   primaryLight: '#D4A574',
-    // },
+    preset: 'warm',
   },
 
   // ===== UI LABELS =====
